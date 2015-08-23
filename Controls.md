@@ -22,13 +22,19 @@ You can use WordPress default controls as you can see in the demo, in this case 
 ## Text
 `pwpcp_text`
 
-* plain
-* `input_attrs` supported: 
-* `required`,
-* `maxlength`,
-* `type`: `email`, `url`, `text (default)`
-* html (todo)
+### args
 
+| arg             | subargs       | type    | supported values            | default        | required |
+| --------------- | ------------- | ------- | --------------------------- | -------------- | -------- |
+| `'optional'`    |               | boolean |                             | `false`        | -        |
+| `'label'`       |               | string  |                             | `''`           | ✔        |
+| `'description'` |               | string  |                             | `''`           | -        |
+| `'type'`        |               | string  |                             | `'pwpcp_text'` | ✔        |
+| `'input_attrs'` |               | array   |                             | `array()`      | -        |
+|                 | `'maxlength'` | number  | 1->...                      | `''`           | -        |
+|                 | `'type'`      | string  | `'email'`,`'url'`, `'text'` | `'text'`       | -        |
+
+### code example
 ```php
 'field-id' => array(
 	'setting' => array(
@@ -38,16 +44,51 @@ You can use WordPress default controls as you can see in the demo, in this case 
 	'control' => array(
 		'label' => __( 'Text', 'textdomain' ),
 		'description' => __( 'A text field.', 'textdomain' ),
-		'type' => 'pwpcp_text', // required
-		'input_attrs' => array( // optional
-			'required' => true // default: false,
-			'maxlength' => 15 // default: null,
-			'type' => 'email', // supported: 'url', default: 'text',
+		'type' => 'pwpcp_text',
+		'input_attrs' => array(
+			'maxlength' => 15,
+			'type' => 'email',
 		),
 	)
 ),
 ```
-to escape html in js
+
+## Textarea
+`pwpcp_textarea`
+
+### args
+
+| arg             | subargs       | type    | supported values  | default            | required |
+| --------------- | ------------- | ------- | ----------------- | ------------------ | -------- |
+| `'optional'`    |               | boolean |                   | `false`            | -        |
+| `'label'`       |               | string  |                   | `''`               | ✔        |
+| `'description'` |               | string  |                   | `''`               | -        |
+| `'type'`        |               | string  |                   | `'pwpcp_textarea'` | ✔        |
+| `'allowHTML'`   |               | boolean |                   | `false`            | -        |
+| `'input_attrs'` |               | array   |                   | `array()`          | -        |
+|                 | `'maxlength'` | number  | 1->...            | `''`               | -        |
+|                 | `'rows'`      | number  | 1->...            | `4`                | -        |
+| `'wp_editor'`   |               | boolean|array |             | `false`          | -        |
+|                 | `'toolbar1'`  | string  | *a comma separated string* | `false`          | -        |
+
+### code example
+```php
+'field-id' => array(
+	'setting' => array(
+		'default' => 'Lot of text',
+		'transport' => 'postMessage',
+	),
+	'control' => array(
+		'label' => __( 'Textarea', 'textdomain' ),
+		'description' => __( 'A textarea field.', 'textdomain' ),
+		'type' => 'pwpcp_textarea',
+		'input_attrs' => array(
+			'maxlength' => 130,
+			'rows' => 5,
+		),
+	)
+),
+```
 
 ## Number
 `pwpcp_number`
