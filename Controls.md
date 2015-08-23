@@ -22,7 +22,7 @@ You can use WordPress default controls as you can see in the demo, in this case 
 ## Text
 `pwpcp_text`
 
-### args
+### Text args
 
 | arg             | subargs       | type    | supported values            | default        | required |
 | :-------------- | :------------ | :------ | :-------------------------- | :------------- | :------- |
@@ -34,7 +34,7 @@ You can use WordPress default controls as you can see in the demo, in this case 
 |                 | `'maxlength'` | number  | 1->...                      | `''`           | -        |
 |                 | `'type'`      | string  | `'email'`,`'url'`, `'text'` | `'text'`       | -        |
 
-### code example
+### Text code sample
 ```php
 'field-id' => array(
 	'setting' => array(
@@ -56,7 +56,7 @@ You can use WordPress default controls as you can see in the demo, in this case 
 ## Textarea
 `pwpcp_textarea`
 
-### args
+### Textarea args
 
 | arg             | subargs       | type    | required | default            | supported values | 
 | :-------------- | :------------ | :------ | :------- | :----------------- | :--------------- |
@@ -72,7 +72,7 @@ You can use WordPress default controls as you can see in the demo, in this case 
 |                 | `'toolbar1'`  | string  |          | `'styleselect,bold,italic,strikethrough,underline,blockquote,bullist,numlist,alignleft,aligncenter,alignright,undo,redo'` | | *a comma separated string* |
 menubar: false,
 
-### code example
+### Textarea sample code
 ```php
 'field-id' => array(
 	'setting' => array(
