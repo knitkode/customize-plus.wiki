@@ -25,7 +25,7 @@ You can use WordPress default controls as you can see in the demo, in this case 
 ### args
 
 | arg             | subargs       | type    | supported values            | default        | required |
-| --------------- | ------------- | ------- | --------------------------- | -------------- | -------- |
+| :-------------- | :------------ | :------ | :-------------------------- | :------------- | :------- |
 | `'optional'`    |               | boolean |                             | `false`        | -        |
 | `'label'`       |               | string  |                             | `''`           | ✔        |
 | `'description'` |               | string  |                             | `''`           | -        |
@@ -58,18 +58,19 @@ You can use WordPress default controls as you can see in the demo, in this case 
 
 ### args
 
-| arg             | subargs       | type    | supported values  | default            | required |
-| --------------- | ------------- | ------- | ----------------- | ------------------ | -------- |
-| `'optional'`    |               | boolean |                   | `false`            | -        |
-| `'label'`       |               | string  |                   | `''`               | ✔        |
-| `'description'` |               | string  |                   | `''`               | -        |
-| `'type'`        |               | string  |                   | `'pwpcp_textarea'` | ✔        |
-| `'allowHTML'`   |               | boolean |                   | `false`            | -        |
-| `'input_attrs'` |               | array   |                   | `array()`          | -        |
-|                 | `'maxlength'` | number  | 1->...            | `''`               | -        |
-|                 | `'rows'`      | number  | 1->...            | `4`                | -        |
-| `'wp_editor'`   |               | boolean|array |             | `false`          | -        |
-|                 | `'toolbar1'`  | string  | *a comma separated string* | `false`          | -        |
+| arg             | subargs       | type    | required | default            | supported values | 
+| :-------------- | :------------ | :------ | :------- | :----------------- | :--------------- |
+| `'optional'`    |               | boolean |          | `false`            |                  | 
+| `'label'`       |               | string  | ✔        | `''`               |                  |
+| `'description'` |               | string  |          | `''`               |                  |
+| `'type'`        |               | string  |  ✔       | `'pwpcp_textarea'` |                  |
+| `'allowHTML'`   |               | boolean |          | `false`            |                  |
+| `'input_attrs'` |               | array   |          | `array()`          |                  |
+|                 | `'maxlength'` | number  |          | `''`               | 1->...           |
+|                 | `'rows'`      | number  |          | `4`                | 1->...           |
+| `'wp_editor'`   |               | boolean/array |    | `false`            |                  |
+|                 | `'toolbar1'`  | string  |          | `'styleselect,bold,italic,strikethrough,underline,blockquote,bullist,numlist,alignleft,aligncenter,alignright,undo,redo'` | | *a comma separated string* |
+menubar: false,
 
 ### code example
 ```php
