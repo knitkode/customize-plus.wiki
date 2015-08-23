@@ -86,6 +86,9 @@ You can use WordPress default controls as you can see in the demo, in this case 
 			'maxlength' => 130,
 			'rows' => 5,
 		),
+		'wp_editor' => array(
+			'toolbar1' => 'bold,italic,underline,undo,redo',
+		),
 	)
 ),
 ```
