@@ -1,4 +1,4 @@
-![Customize Plus Docs](https://lh6.googleusercontent.com/J78R8EYkTG769Wdp6jrRBHUQKyhtkyiDknC8dH4OioOat_t-VUEVsg6BxX_sUhJrg3uRGCdE31hRdGE=w1896-h848)
+![Customize Plus Docs](https://lh3.googleusercontent.com/a2UrrsCs3s-1omVINPLKDWphLX-h9rfI-Aa1yYJeSqoRhz1Ry8q54I2JuMuUE2HQWp1cWrY55KkbFhU=w1896-h848)
 
 ## Description
 `pwpcp_textarea`
