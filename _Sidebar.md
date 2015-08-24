@@ -12,38 +12,38 @@ Customize Plus would be nothing without a theme which implements it. Learn how e
 # Anatomy
 
 ## Components
-* [Compiler](https://github.com/PlusWP/customize-plus-premium/wiki/component-compiler)
-* [Search](https://github.com/PlusWP/customize-plus-premium/wiki/component-search)
-* [Resizer](https://github.com/PlusWP/customize-plus-premium/wiki/component-resizer)
-* [Screen Preview](https://github.com/PlusWP/customize-plus-premium/wiki/component-screenpreview)
-* [Advanced](https://github.com/PlusWP/customize-plus-premium/wiki/component-advanced)
-* [Export](https://github.com/PlusWP/customize-plus-premium/wiki/component-export)
-* [Import](https://github.com/PlusWP/customize-plus-premium/wiki/component-import)
-* [Info](https://github.com/PlusWP/customize-plus-premium/wiki/component-info)
-* [Code Editor](https://github.com/PlusWP/customize-plus-premium/wiki/component-codeeditor)
+* [Compiler](https://github.com/PlusWP/customize-plus-premium/wiki/Component-Compiler)
+* [Search](https://github.com/PlusWP/customize-plus-premium/wiki/Component-Search)
+* [Resizer](https://github.com/PlusWP/customize-plus-premium/wiki/Component-Resizer)
+* [Screen Preview](https://github.com/PlusWP/customize-plus-premium/wiki/Component-ScreenPreview)
+* [Advanced](https://github.com/PlusWP/customize-plus-premium/wiki/Component-Advanced)
+* [Export](https://github.com/PlusWP/customize-plus-premium/wiki/Component-Export)
+* [Import](https://github.com/PlusWP/customize-plus-premium/wiki/Component-Import)
+* [Info](https://github.com/PlusWP/customize-plus-premium/wiki/Component-Info)
+* [Code Editor](https://github.com/PlusWP/customize-plus-premium/wiki/Component-CodeEditor)
 
 ## Controls
-* [color](https://github.com/PlusWP/customize-plus/wiki/control-color)
-* [toggle](https://github.com/PlusWP/customize-plus/wiki/control-toggle)
-* [multicheckbox](https://github.com/PlusWP/customize-plus/wiki/control-multicheckbox)
-* [radio](https://github.com/PlusWP/customize-plus/wiki/control-radio)
-* [buttonset](https://github.com/PlusWP/customize-plus/wiki/control-buttonset)
-* [radio image](https://github.com/PlusWP/customize-plus/wiki/control-radio_image)
-* [select](https://github.com/PlusWP/customize-plus/wiki/control-select)
-* [text](https://github.com/PlusWP/customize-plus/wiki/control-text)
-* [textarea](https://github.com/PlusWP/customize-plus/wiki/control-textarea)
-* [number](https://github.com/PlusWP/customize-plus/wiki/control-number)
-* [slider](https://github.com/PlusWP/customize-plus/wiki/control-slider)
-* [dynamic color](https://github.com/PlusWP/customize-plus-premium/wiki/control-color_dynamic)
-* [dynamic size](https://github.com/PlusWP/customize-plus-premium/wiki/control-size_dynamic)
-* [knob](https://github.com/PlusWP/customize-plus-premium/wiki/control-knob)
-* [date](https://github.com/PlusWP/customize-plus-premium/wiki/control-date)
+* [color](https://github.com/PlusWP/customize-plus/wiki/Control-Color)
+* [toggle](https://github.com/PlusWP/customize-plus/wiki/Control-Toggle)
+* [multicheckbox](https://github.com/PlusWP/customize-plus/wiki/Control-Multicheckbox)
+* [radio](https://github.com/PlusWP/customize-plus/wiki/Control-Radio)
+* [buttonset](https://github.com/PlusWP/customize-plus/wiki/Control-Buttonset)
+* [radio image](https://github.com/PlusWP/customize-plus/wiki/Control-Radio_Image)
+* [select](https://github.com/PlusWP/customize-plus/wiki/Control-Select)
+* [text](https://github.com/PlusWP/customize-plus/wiki/Control-Text)
+* [textarea](https://github.com/PlusWP/customize-plus/wiki/Control-Textarea)
+* [number](https://github.com/PlusWP/customize-plus/wiki/Control-Number)
+* [slider](https://github.com/PlusWP/customize-plus/wiki/Control-Slider)
+* [dynamic color](https://github.com/PlusWP/customize-plus-premium/wiki/Control-Color_Dynamic)
+* [dynamic size](https://github.com/PlusWP/customize-plus-premium/wiki/Control-Size_Dynamic)
+* [knob](https://github.com/PlusWP/customize-plus-premium/wiki/Control-Knob)
+* [date](https://github.com/PlusWP/customize-plus-premium/wiki/Control-Date)
 
 ## Sections
-* [base](https://github.com/PlusWP/customize-plus-premium/wiki/section-base)
+* [base](https://github.com/PlusWP/customize-plus-premium/wiki/Section-Base)
 
 ## Panels
-* [base](https://github.com/PlusWP/customize-plus-premium/wiki/panel-base)
+* [base](https://github.com/PlusWP/customize-plus-premium/wiki/Panel-Base)
 
 
 # Topics
