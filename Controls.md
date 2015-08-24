@@ -53,46 +53,7 @@ You can use WordPress default controls as you can see in the demo, in this case 
 ),
 ```
 
-## Textarea
-`pwpcp_textarea`
 
-### Textarea args
-
-| arg             | subargs       | type    | required | default            | supported values | 
-| :-------------- | :------------ | :------ | :------- | :----------------- | :--------------- |
-| `'optional'`    |               | boolean |          | `false`            |                  | 
-| `'label'`       |               | string  | ✔        | `''`               |                  |
-| `'description'` |               | string  |          | `''`               |                  |
-| `'type'`        |               | string  |  ✔       | `'pwpcp_textarea'` |                  |
-| `'allowHTML'`   |               | boolean |          | `false`            |                  |
-| `'input_attrs'` |               | array   |          | `array()`          |                  |
-|                 | `'maxlength'` | number  |          | `''`               | 1->...           |
-|                 | `'rows'`      | number  |          | `4`                | 1->...           |
-| `'wp_editor'`   |               | boolean/array |    | `false`            |                  |
-|                 | `'toolbar1'`  | string  |          | `'styleselect,bold,italic,strikethrough,underline,blockquote,bullist,numlist,alignleft,aligncenter,alignright,undo,redo'` | | *a comma separated string* |
-menubar: false,
-
-### Textarea sample code
-```php
-'field-id' => array(
-	'setting' => array(
-		'default' => 'Lot of text',
-		'transport' => 'postMessage',
-	),
-	'control' => array(
-		'label' => __( 'Textarea', 'textdomain' ),
-		'description' => __( 'A textarea field.', 'textdomain' ),
-		'type' => 'pwpcp_textarea',
-		'input_attrs' => array(
-			'maxlength' => 130,
-			'rows' => 5,
-		),
-		'wp_editor' => array(
-			'toolbar1' => 'bold,italic,underline,undo,redo',
-		),
-	)
-),
-```
 
 ## Number
 `pwpcp_number`
