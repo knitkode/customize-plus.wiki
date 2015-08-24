@@ -19,6 +19,12 @@ All controls setting are required by default, set `'optional' => true` to allow 
 ### WordPress native controls
 You can use WordPress default controls as you can see in the demo, in this case you are in charge to handle the sanitization, defininig a 'sanitization_callback'
 
+
+You can still use all the WordPress native controls:
+* [[dropdown-pages]]
+* [[editor]]
+* [[upload]]
+
 ## Text
 `pwpcp_text`
 
