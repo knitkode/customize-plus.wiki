@@ -12,15 +12,15 @@ Customize Plus would be nothing without a theme which implements it. Learn how e
 # Anatomy
 
 ## Components
-* [Compiler](https://github.com/PlusWP/customize-plus-premium/wiki/Component-Compiler)
-* [Search](https://github.com/PlusWP/customize-plus-premium/wiki/Component-Search)
-* [Resizer](https://github.com/PlusWP/customize-plus-premium/wiki/Component-Resizer)
-* [Screen Preview](https://github.com/PlusWP/customize-plus-premium/wiki/Component-ScreenPreview)
-* [Advanced](https://github.com/PlusWP/customize-plus-premium/wiki/Component-Advanced)
-* [Export](https://github.com/PlusWP/customize-plus-premium/wiki/Component-Export)
-* [Import](https://github.com/PlusWP/customize-plus-premium/wiki/Component-Import)
-* [Info](https://github.com/PlusWP/customize-plus-premium/wiki/Component-Info)
-* [Code Editor](https://github.com/PlusWP/customize-plus-premium/wiki/Component-CodeEditor)
+* [Compiler](https://github.com/PlusWP/customize-plus/wiki/Component-Compiler)
+* [Search](https://github.com/PlusWP/customize-plus/wiki/Component-Search)
+* [Resizer](https://github.com/PlusWP/customize-plus/wiki/Component-Resizer)
+* [Screen Preview](https://github.com/PlusWP/customize-plus/wiki/Component-ScreenPreview)
+* [Advanced](https://github.com/PlusWP/customize-plus/wiki/Component-Advanced)
+* [Export](https://github.com/PlusWP/customize-plus/wiki/Component-Export)
+* [Import](https://github.com/PlusWP/customize-plus/wiki/Component-Import)
+* [Info](https://github.com/PlusWP/customize-plus/wiki/Component-Info)
+* [Code Editor](https://github.com/PlusWP/customize-plus/wiki/Component-CodeEditor)
 
 ## Controls
 * [color](https://github.com/PlusWP/customize-plus/wiki/Control-Color)
@@ -34,16 +34,16 @@ Customize Plus would be nothing without a theme which implements it. Learn how e
 * [textarea](https://github.com/PlusWP/customize-plus/wiki/Control-Textarea)
 * [number](https://github.com/PlusWP/customize-plus/wiki/Control-Number)
 * [slider](https://github.com/PlusWP/customize-plus/wiki/Control-Slider)
-* [dynamic color](https://github.com/PlusWP/customize-plus-premium/wiki/Control-Color_Dynamic)
-* [dynamic size](https://github.com/PlusWP/customize-plus-premium/wiki/Control-Size_Dynamic)
-* [knob](https://github.com/PlusWP/customize-plus-premium/wiki/Control-Knob)
-* [date](https://github.com/PlusWP/customize-plus-premium/wiki/Control-Date)
+* [dynamic color](https://github.com/PlusWP/customize-plus/wiki/Control-Color_Dynamic)
+* [dynamic size](https://github.com/PlusWP/customize-plus/wiki/Control-Size_Dynamic)
+* [knob](https://github.com/PlusWP/customize-plus/wiki/Control-Knob)
+* [date](https://github.com/PlusWP/customize-plus/wiki/Control-Date)
 
 ## Sections
-* [base](https://github.com/PlusWP/customize-plus-premium/wiki/Section-Base)
+* [base](https://github.com/PlusWP/customize-plus/wiki/Section-Base)
 
 ## Panels
-* [base](https://github.com/PlusWP/customize-plus-premium/wiki/Panel-Base)
+* [base](https://github.com/PlusWP/customize-plus/wiki/Panel-Base)
 
 
 # Topics
