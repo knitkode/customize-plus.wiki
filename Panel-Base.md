@@ -1,4 +1,4 @@
-## Base :star:
+## Base _(:star: Premium)_
 `pwpcp_panel`
 
 ### Features
