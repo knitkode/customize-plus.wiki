@@ -35,15 +35,15 @@ Customize Plus would be nothing without a theme which implements it. Learn how e
 * [number](https://github.com/PlusWP/customize-plus/wiki/control-number)
 * [slider](https://github.com/PlusWP/customize-plus/wiki/control-slider)
 * [dynamic color](https://github.com/PlusWP/customize-plus-premium/wiki/control-color_dynamic)
+* [dynamic size](https://github.com/PlusWP/customize-plus-premium/wiki/control-size_dynamic)
+* [knob](https://github.com/PlusWP/customize-plus-premium/wiki/control-knob)
+* [date](https://github.com/PlusWP/customize-plus-premium/wiki/control-date)
 
-## Controls
-* [color](https://github.com/PlusWP/customize-plus/wiki/control-color)
+## Sections
+* [base](https://github.com/PlusWP/customize-plus-premium/wiki/section-base)
 
-You can still use all the WordPress native controls:
-* [[dropdown-pages]]
-* [[editor]]
-* [[upload]]
-ecc.
+## Panels
+* [base](https://github.com/PlusWP/customize-plus-premium/wiki/panel-base)
 
 
 # Topics
