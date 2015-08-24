@@ -1,4 +1,4 @@
-![Customize Plus Docs](https://raw.githubusercontent.com/PlusWP/customize-plus/gh-pages-dev/_other/images/customize-plus--docs--header_small.png)
+![Customize Plus Docs](https://raw.githubusercontent.com/PlusWP/roots/master/design/customize-plus/customize-plus--docs--header_small.png)
 
 # Basics
 
