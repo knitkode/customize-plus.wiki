@@ -1,7 +1,4 @@
-# Panels
-* base
-
-## Base
+## Base :star:
 `pwpcp_panel`
 
 ### Features
