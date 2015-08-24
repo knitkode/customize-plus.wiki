@@ -1,0 +1,3 @@
+![Customize Plus Docs](https://lh3.googleusercontent.com/a2UrrsCs3s-1omVINPLKDWphLX-h9rfI-Aa1yYJeSqoRhz1Ry8q54I2JuMuUE2HQWp1cWrY55KkbFhU=w1896-h848)
+
+The premium version of Customize Plus has some additional functionalities called components. Each component can be either enable or disabled by the user, or can be declared as required by the current theme, as specified by the theme's developer. In this case the required component can't be disabled by the user.
