@@ -1,7 +1,7 @@
-# Sections
-* base
+## Base :star: 
 
-## Base
+> :star: _Included only in Customize Plus Premium_
+
 `pwpcp_section`
 
 ### Features
