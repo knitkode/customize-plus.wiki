@@ -22,7 +22,7 @@ Customize Plus would be nothing without a theme which implements it. Learn how e
 * [Info](https://github.com/PlusWP/customize-plus/wiki/Component-Info)
 * [Code Editor](https://github.com/PlusWP/customize-plus/wiki/Component-CodeEditor)
 
-## Controls
+## [[Controls]]
 * [color](https://github.com/PlusWP/customize-plus/wiki/Control-Color)
 * [toggle](https://github.com/PlusWP/customize-plus/wiki/Control-Toggle)
 * [multicheckbox](https://github.com/PlusWP/customize-plus/wiki/Control-Multicheckbox)
