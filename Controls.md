@@ -25,42 +25,6 @@ You can still use all the WordPress native controls:
 * [[editor]]
 * [[upload]]
 
-## Text
-`pwpcp_text`
-
-### Text args
-
-| arg             | subargs       | type    | supported values            | default        | required |
-| :-------------- | :------------ | :------ | :-------------------------- | :------------- | :------- |
-| `'optional'`    |               | boolean |                             | `false`        | -        |
-| `'label'`       |               | string  |                             | `''`           | ✔        |
-| `'description'` |               | string  |                             | `''`           | -        |
-| `'type'`        |               | string  |                             | `'pwpcp_text'` | ✔        |
-| `'input_attrs'` |               | array   |                             | `array()`      | -        |
-|                 | `'maxlength'` | number  | 1->...                      | `''`           | -        |
-|                 | `'type'`      | string  | `'email'`,`'url'`, `'text'` | `'text'`       | -        |
-
-### Text code sample
-```php
-'field-id' => array(
-	'setting' => array(
-		'default' => 'Some text',
-		'transport' => 'postMessage',
-	),
-	'control' => array(
-		'label' => __( 'Text', 'textdomain' ),
-		'description' => __( 'A text field.', 'textdomain' ),
-		'type' => 'pwpcp_text',
-		'input_attrs' => array(
-			'maxlength' => 15,
-			'type' => 'email',
-		),
-	)
-),
-```
-
-
-
 ## Number
 `pwpcp_number`
 
