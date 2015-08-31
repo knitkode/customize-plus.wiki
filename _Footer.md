@@ -1,1 +1,1 @@
-:registered: PlusWP 2015 | [pluswp.com](http://pluswp.com) | dev@pluswp.com
+:copyright: PlusWP 2015 | [pluswp.com](http://pluswp.com) | dev@pluswp.com
