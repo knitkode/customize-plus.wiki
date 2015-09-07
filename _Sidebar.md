@@ -11,7 +11,7 @@ Customize Plus would be nothing without a theme which implements it. Learn how e
 
 # Anatomy
 
-## Components
+## [[Components]]
 * [Compiler](https://github.com/PlusWP/customize-plus/wiki/Component-Compiler)
 * [Search](https://github.com/PlusWP/customize-plus/wiki/Component-Search)
 * [Resizer](https://github.com/PlusWP/customize-plus/wiki/Component-Resizer)
