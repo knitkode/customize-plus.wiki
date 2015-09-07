@@ -1,3 +1,5 @@
-![Customize Plus Docs](https://lh3.googleusercontent.com/a2UrrsCs3s-1omVINPLKDWphLX-h9rfI-Aa1yYJeSqoRhz1Ry8q54I2JuMuUE2HQWp1cWrY55KkbFhU=w1896-h848)
+**Customize Plus Premium** enhance the WordPress Customize screen and its possibilities through a set of Components. Each component is independent from each other and can therefore be enabled or disabled individually according to your needs. Most of the components needs a theme that explicitly supports them to have a real and visible effect, others, instead, can be enabled on any theme. Despite this difference every component can be activated by the user at his own risk, even though the theme should but does not support it. In this case there is no real danger, but, depending on the component, its effect or its possibilities might be irrelevant or bring to unexpected visual results in the Customize screen.
+
+Check the documentation of each component for more details.
 
 The premium version of Customize Plus has some additional functionalities called components. Each component can be either enable or disabled by the user, or can be declared as required by the current theme, as specified by the theme's developer. In this case the required component can't be disabled by the user.
