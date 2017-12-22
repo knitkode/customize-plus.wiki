@@ -1,1 +1,1 @@
-:copyright: PlusWP 2015 | [pluswp.com](http://pluswp.com) | dev@pluswp.com
+:copyright: KnitKode 2017 | [knitkode.com](https://knitkode.com) | dev@knitkode.com
